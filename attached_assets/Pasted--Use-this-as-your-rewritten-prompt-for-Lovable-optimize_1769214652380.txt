@@ -1,0 +1,184 @@
+
+Use this as your rewritten prompt for Lovable, optimized for generating a full marketing site and structure for Coastal Fence Rentals:
+
+Build a modern, responsive marketing website for Coastal Fence Rentals, a commercial temporary fence rental company. The site should feel professional, trustworthy, and construction-focused, using the brand colors and style from the Coastal Fence Rentals logo (navy blue, lighter blue accents, white, and light gray fence elements). Design for both desktop and mobile, with strong calls to action for quote requests and phone calls.
+
+Brand & Visual Direction
+Prominently feature the Coastal Fence Rentals logo in the header and footer.
+
+Color palette: navy blue as the primary color, lighter blues for accents, white backgrounds, and subtle light gray fence patterns or line-work to echo chain-link fencing.
+
+Style: clean, minimal, and bold; easy to scan for busy contractors and project managers.
+
+Photography: temporary fencing on active construction sites, events, and secured perimeters.
+
+Site Structure / Sections
+1. Hero Section (Homepage)
+Headline: “Reliable Temporary Fence Rentals for Events, Construction & Security”
+
+Sub-headline: “Fast Installation - Durable Fencing - Flexible Rental Terms”
+
+Primary CTA button: “Get a Free Quote” (scrolls to or opens the quote/contact form).
+
+Secondary CTA button: “Call Us Today” (mobile: tap-to-call).
+
+Add a brief supporting sentence about serving contractors, event organizers, and property managers.
+
+Background: image of a construction site or event with Coastal-style fencing, overlaid with a blue gradient that matches the logo.
+
+2. About Us
+Section title: “About Our Company”
+
+Body copy:
+“At Coastal Fence Rentals, we’re dedicated to providing high-quality temporary fencing solutions throughout [Service Area — e.g., New Orleans, LA & Surrounding Parishes]. Family-owned and locally operated, we bring dependable service, industry expertise, and affordable pricing to every job — big or small. Whether you need temporary fencing for a one-day event, long-term construction site security, or crowd control, our team has you covered with options that protect your worksite, guests, and property.”
+
+Subheading: “Our Mission”
+Text: “Our mission is simple — to deliver dependable, cost-effective temporary fencing solutions with exceptional customer service.”
+
+Subheading: “Why Choose Us?”
+Use an icon list or bullet grid for:
+
+Fast & professional installation
+
+Flexible rental terms
+
+Durable, commercial-grade fencing
+
+Competitive pricing with transparent quotes
+
+Local know-how and responsive support
+
+3. Services — What We Offer
+Section title: “Services — What We Offer”
+
+Use cards or columns for each service, with an icon or photo and short description.
+
+Service: Temporary Fence Rentals
+
+Text: “Secure, heavy-duty fence panels perfect for construction site perimeter fencing, renovation and utility work, and safety barricades.”
+
+“Available options:” list: standard temporary fence panels, privacy screens, gates and access points.
+
+Service: (Future Plan) Event Fencing
+
+Label clearly as “Future Service” or “Coming Soon” if desired.
+
+Text: “Keep your event safe and organized with customizable fencing solutions for festivals, concerts, weddings, private functions, sporting events, public gatherings, and fairs. Crowd control systems help guide foot traffic and secure restricted areas.”
+
+Service: Construction Site Fencing
+
+Text: “Protect your project with rugged, reliable temporary fence systems, including OSHA-compliant options, durable steel panels, and optional privacy and windscreen attachments. Ideal for residential and commercial job sites, demolition perimeters, and public works projects.”
+
+Service: Security & Safety Fencing
+
+Text: “Ensure safety and minimize liability with high-security mesh panels, anti-climb fencing, and custom gate solutions designed to protect people, equipment, and property.”
+
+4. Rental Details & How It Works
+Section title: “Rental Details & What’s Included”
+
+Text: “When you rent from Coastal Fence Rentals, you get:”
+
+Fence panels delivered to your location
+
+Professional installation & removal
+
+Optional accessories (sandbags, gates, privacy screens)
+
+Flexible short- or long-term plans
+
+Subheading: “Rental Terms”
+
+Daily, weekly, and monthly options
+
+Discounts available for long-term contracts
+
+Subheading: “How It Works (3 Easy Steps)”
+
+Request a Quote – Fill out a quick online form or call to discuss requirements.
+
+Schedule Delivery & Installation – Convenient delivery and installation, with same-day service available in many areas.
+
+Enjoy a Secure Perimeter – Coastal Fence Rentals removes the fencing when your project is complete.
+
+5. Testimonials / Reviews
+Section title: “Testimonials / Reviews”
+
+Use cards or sliders for testimonials, for example:
+
+“Great pricing and fast installation. Saved us time on our construction site!” — M. Johnson
+
+“Perfect fence system for our outdoor event — crew was friendly and professional.” — S. Rodriguez
+
+“Reliable service every time we call.” — K. Lee
+
+6. Service Areas
+Section title: “Service Areas”
+
+Text: “We proudly serve:” followed by a list or pill-style badges:
+
+New Orleans, LA
+
+Metairie, LA
+
+Kenner, LA
+
+Slidell, LA
+
+Baton Rouge, LA
+
+And surrounding communities!
+
+Optionally include a simple map graphic or stylized map of the region.
+
+7. Contact / Get a Quote
+Section title: “Contact Us”
+
+Subheading: “Ready to Rent Temporary Fencing? Get a fast quote or schedule delivery!”
+
+Show static contact info:
+
+Phone (click-to-call)
+
+Email
+
+“Service Area: [Your City] & Beyond”
+
+Prominent CTA button: “Get a Quote”
+
+Quote/Contact form fields:
+
+Name
+
+Company
+
+Phone
+
+Email
+
+Jobsite Address
+
+Project Type
+
+Desired Start Date
+
+Estimated Fence Length
+
+Message / Project Details
+
+8. Footer
+Include the Coastal Fence Rentals logo and name.
+
+Show phone, email, and physical or mailing address.
+
+Short tagline such as: “Temporary fence solutions for construction, events, and property security.”
+
+Quick links: Home, Services, Service Areas, Contact.
+
+Copyright line with current year.
+
+SEO & Copy Guidelines
+Naturally incorporate primary phrases like: “temporary fence rentals,” “fence rentals near me,” “construction site fencing,” “event fencing solutions,” and “security fence rentals.”
+
+Use secondary phrases where appropriate: “fence installation services,” “temporary perimeter fencing,” “fence rental company,” and “privacy screen fencing.”
+
+Keep copy clear, direct, and action-oriented, focusing on reliability, speed, and local service.
